@@ -12,11 +12,9 @@
     </editor-bookmarks>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/Telas/CadastrarReceita.java</file>
-            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/minhas_receitas/Receitas.java</file>
-            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/Telas/VisualizarReceita.java</file>
-            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/minhas_receitas/ListaReceitas.java</file>
-            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/Telas/CadastrarIngredientes.java</file>
+            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/View/CadastrarReceita.java</file>
+            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/model/DAO/ReceitasDAO.java</file>
+            <file>file:/C:/Users/Usuário/Documents/NetBeansProjects/Minhas_Receitas/src/model/DAO/IngredientesDAO.java</file>
         </group>
     </open-files>
 </project-private>
