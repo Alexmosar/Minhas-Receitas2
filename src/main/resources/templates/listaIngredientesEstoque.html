@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Estoque de Ingredientes</title>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/estoque-lista.css}">
+
+</head>
+<body>
+
+<div class="container mt-4">
+
+    <h2 class="text-center mb-4">📦 Estoque de Ingredientes</h2>
+    <div class="alert alert-danger">
+    🔴 Itens vencidos aparecem em vermelho
+</div>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Ingrediente</th>
+            <th>Quantidade</th>
+            <th>Data da Compra</th>
+            <th>Validade</th>
+            <th>Status</th>
+
+        </tr>
+        </thead>
+
+  <tbody>
+
+<tr th:each="item : ${estoque}"
+    th:with="
+        hoje=${T(java.time.LocalDate).now()},
+        vencido=${item.validade != null and item.validade.isBefore(hoje)},
+        alerta=${item.validade != null and !vencido and item.validade.isBefore(hoje.plusDays(5))}
+    "
+    th:class="${vencido} ? 'estoque-vencido' : (${alerta} ? 'estoque-alerta' : 'estoque-ok')">
+
+    <td th:text="${item.id}"></td>
+    <td th:text="${item.ingrediente.nome}"></td>
+    <td th:text="${item.quantidade}"></td>
+    <td th:text="${#temporals.format(item.dataCompra, 'dd/MM/yyyy')}"></td>
+    <td th:text="${#temporals.format(item.validade, 'dd/MM/yyyy')}"></td>
+
+    <!-- STATUS -->
+    <td>
+        <span th:if="${vencido}" class="badge-status badge-vencido">Vencido</span>
+        <span th:if="${alerta}" class="badge-status badge-alerta">Vence em breve</span>
+        <span th:if="${!vencido and !alerta}" class="badge-status badge-ok">OK</span>
+    </td>
+
+</tr>
+
+<tr th:if="${estoque.size() == 0}">
+    <td colspan="6" class="text-center text-muted">
+        Nenhum ingrediente no estoque.
+    </td>
+</tr>
+
+</tbody>
+
+    </table>
+
+    <div class="text-end">
+        <a href="/estoque/novo" class="btn btn-success">➕ Nova Compra</a>
+        <a href="/listagemR" class="btn btn-secondary">⬅ Voltar</a>
+    </div>
+
+</div>
+
+</body>
+</html>

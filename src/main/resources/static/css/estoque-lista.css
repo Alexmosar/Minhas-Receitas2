@@ -1,0 +1,86 @@
+body {
+    background: #f4f6f9;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Container principal */
+.container {
+    margin-top: 50px;
+}
+
+/* Título */
+h2 {
+    font-weight: 700;
+    color: #2d3748;
+}
+
+/* Tabela */
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+/* Cabeçalho */
+.table thead {
+    background: linear-gradient(135deg, #2f855a, #38a169);
+    color: white;
+}
+
+/* Linhas */
+.table tbody tr {
+    transition: all 0.2s ease-in-out;
+}
+
+.table tbody tr:hover {
+    background-color: #edf2f7;
+}
+
+/* Estados do estoque */
+.estoque-ok {
+    background-color: #e6fffa !important;
+    color: #065f46;
+}
+
+.estoque-alerta {
+    background-color: #fffbea !important;
+    color: #92400e;
+}
+
+.estoque-vencido {
+    background-color: #ffe4e6 !important;
+    color: #991b1b;
+    font-weight: 700;
+}
+
+/* Badge de status */
+.badge-status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-ok {
+    background: #38a169;
+    color: white;
+}
+
+.badge-alerta {
+    background: #f59e0b;
+    color: white;
+}
+
+.badge-vencido {
+    background: #dc2626;
+    color: white;
+}
+.estoque-vencido { background-color: #ffe5e5; }
+.estoque-alerta  { background-color: #fff6cc; }
+.estoque-ok      { background-color: #e6ffe6; }
+
+.badge-vencido { background:#dc3545; color:white; }
+.badge-alerta  { background:#ffc107; color:black; }
+.badge-ok      { background:#198754; color:white; }

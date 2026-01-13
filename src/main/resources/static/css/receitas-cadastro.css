@@ -1,0 +1,116 @@
+/* ===== ESTILO GERAL ===== */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #2c3e50;
+}
+
+/* ===== FORMULÁRIO ===== */
+form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== PARÁGRAFOS ===== */
+form p {
+    margin-bottom: 18px;
+    font-weight: bold;
+    color: #495057;
+}
+
+/* ===== CAMPOS DE TEXTO ===== */
+form input[type="text"],
+form select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+}
+
+/* ===== FIELDSET ===== */
+fieldset {
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    padding: 0 10px;
+    font-weight: bold;
+    color: #198754;
+}
+
+/* ===== BOTÃO ADICIONAR INGREDIENTE ===== */
+button[type="button"] {
+    margin-top: 10px;
+    padding: 8px 18px;
+    border-radius: 6px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    cursor: pointer;
+}
+
+button[type="button"]:hover {
+    background-color: #0b5ed7;
+}
+
+/* ===== LISTA DE INGREDIENTES ===== */
+#listaIngredientes {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+#listaIngredientes li {
+    background-color: #f8f9fa;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+/* ===== BOTÕES PRINCIPAIS ===== */
+input[type="submit"],
+input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Botão cadastrar */
+input[type="submit"] {
+    background-color: #198754;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #157347;
+}
+
+/* Botão voltar */
+input[type="button"] {
+    background-color: #6c757d;
+    color: white;
+}
+
+input[type="button"]:hover {
+    background-color: #5c636a;
+}
+

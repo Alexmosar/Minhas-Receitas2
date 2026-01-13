@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Cadastro de Estoque de Ingredientes</title>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" th:href="@{/css/estoque.css}">
+
+</head>
+
+<body class="container mt-4">
+
+<h2>Cadastro de Compra de Ingrediente</h2>
+
+<form th:action="@{/estoque/salvar}" th:object="${estoqueIngrediente}" method="post">
+
+    <!-- Ingrediente -->
+    <div class="mb-3">
+        <label class="form-label">Ingrediente</label>
+        <select class="form-select" th:field="*{ingrediente.id}" required>
+            <option value="">-- Selecione --</option>
+            <option th:each="i : ${ingredientes}"
+                    th:value="${i.id}"
+                    th:text="${i.nome}">
+            </option>
+        </select>
+    </div>
+
+    <!-- Quantidade comprada -->
+    <div class="mb-3">
+        <label class="form-label">Quantidade comprada</label>
+        <input type="text" class="form-control" th:field="*{quantidade}" placeholder="Ex: 2kg, 500g, 1L" required>
+    </div>
+
+    <!-- Data da compra -->
+    <div class="mb-3">
+        <label class="form-label">Data da compra</label>
+        <input type="date" class="form-control" th:field="*{dataCompra}" required>
+    </div>
+
+    <!-- Validade -->
+    <div class="mb-3">
+        <label class="form-label">Validade</label>
+        <input type="date" class="form-control" th:field="*{validade}">
+    </div>
+
+    <button type="submit" class="btn btn-success">Salvar</button>
+    <a href="/" class="btn btn-secondary">Voltar</a>
+
+</form>
+
+</body>
+</html>
+

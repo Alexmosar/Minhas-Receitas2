@@ -1,0 +1,77 @@
+/* ===== ESTILO GERAL ===== */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #2c3e50;
+}
+
+/* ===== FORMULÁRIO ===== */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== CAMPOS ===== */
+form p {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #495057;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+}
+
+/* ===== BOTÕES ===== */
+form input[type="submit"],
+form input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Botão cadastrar */
+form input[type="submit"] {
+    background-color: #198754;
+    color: white;
+}
+
+form input[type="submit"]:hover {
+    background-color: #157347;
+}
+
+/* Botão voltar */
+form input[type="button"] {
+    background-color: #6c757d;
+    color: white;
+}
+
+form input[type="button"]:hover {
+    background-color: #5c636a;
+}
+.erro-js {
+    color: #dc3545;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 4px;
+}
+

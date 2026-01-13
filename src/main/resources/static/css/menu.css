@@ -1,0 +1,65 @@
+/* Reset básico */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6f9;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin: 30px 0;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Barra de navegação */
+nav {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Botões do menu */
+nav a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(135deg, #198754, #28a745);
+    color: white;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+nav a:hover {
+    background: linear-gradient(135deg, #157347, #1e7e34);
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Destaques por tipo */
+nav a:nth-child(1) { background: linear-gradient(135deg, #0d6efd, #0b5ed7); }
+nav a:nth-child(2) { background: linear-gradient(135deg, #20c997, #198754); }
+nav a:nth-child(3) { background: linear-gradient(135deg, #fd7e14, #e8590c); }
+nav a:nth-child(4) { background: linear-gradient(135deg, #6f42c1, #59339d); }
+nav a:nth-child(5) { background: linear-gradient(135deg, #0dcaf0, #0aa2c0); }
+nav a:nth-child(6) { background: linear-gradient(135deg, #ffc107, #d39e00); }
+nav a:nth-child(7) { background: linear-gradient(135deg, #dc3545, #bb2d3b); }
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        grid-template-columns: 1fr;
+    }
+}
+
